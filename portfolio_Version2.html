@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jagannath D | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(120deg, #eef2f3 0%, #8e9eab 100%);
+      color: #2c3e50;
+      line-height: 1.7;
+    }
+    header {
+      background: #2c3e50;
+      color: #fff;
+      padding: 3rem 1rem 2rem 1rem;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.18);
+    }
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 0.6rem;
+      letter-spacing: 1px;
+    }
+    header p {
+      font-size: 1.15rem;
+      font-style: italic;
+    }
+    nav {
+      background: #2980b9;
+      text-align: center;
+      padding: 0.6rem 0;
+      margin-bottom: 2rem;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 1.2rem;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: color 0.2s;
+    }
+    nav a:hover {
+      color: #f1c40f;
+    }
+    main {
+      max-width: 1000px;
+      margin: 2rem auto;
+      background: #fff;
+      padding: 2.3rem 2rem 2rem 2rem;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    }
+    section {
+      margin-bottom: 2.2rem;
+    }
+    h2 {
+      border-left: 5px solid #2980b9;
+      padding-left: 1rem;
+      color: #2980b9;
+      margin-bottom: 1rem;
+      font-size: 1.4rem;
+    }
+    ul {
+      list-style: none;
+      padding-left: 1rem;
+    }
+    ul li::before {
+      content: "\2714";
+      color: #2980b9;
+      font-weight: bold;
+      margin-right: 0.6rem;
+    }
+    a {
+      color: #2980b9;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    a:hover {
+      color: #f1c40f;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.8rem;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .project-card {
+      background: #f8f9fa;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(44,62,80,0.06);
+      padding: 1.2rem;
+      transition: box-shadow 0.2s;
+    }
+    .project-card:hover {
+      box-shadow: 0 4px 16px rgba(44,62,80,0.13);
+    }
+    .project-card h3 {
+      margin-bottom: 0.75rem;
+      color: #2980b9;
+      font-size: 1.1rem;
+    }
+    .project-card p {
+      font-size: 0.98rem;
+      margin-bottom: 0.7rem;
+    }
+    .project-card a {
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    footer {
+      text-align: center;
+      padding: 1.2rem;
+      font-size: 0.95rem;
+      color: #555;
+      margin-top: 2rem;
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 2.1rem; }
+      main { padding: 1rem; }
+      .grid, .projects { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Jagannath D</h1>
+    <p>Cloud & Infrastructure Support Specialist</p>
+  </header>
+  <nav>
+    <a href="#profile">Profile</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+    <a href="#education">Education</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#hobbies">Hobbies</a>
+  </nav>
+  <main>
+    <section id="profile">
+      <h2>Profile</h2>
+      <p>6.3 years of enterprise-level experience in Windows Server, Active Directory, Azure, Citrix VDI, SCCM, and IAM solutions. Known for managing critical incidents, maintaining 99.9% uptime, and ensuring SLA-driven delivery in hybrid IT environments.</p>
+    </section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="project-card">
+          <h3>Azure AD User Automation</h3>
+          <p>Automated onboarding of users to Azure AD with PowerShell, reducing manual effort by 50% and improving accuracy for 5,000+ users.</p>
+          <a href="#">Demo / Details</a>
+        </div>
+        <div class="project-card">
+          <h3>Patch Compliance Dashboard</h3>
+          <p>Designed a dashboard using Grafana and SCCM to visualize patch status across 800+ endpoints and ensure 98.7% compliance.</p>
+          <a href="#">Demo / Details</a>
+        </div>
+        <div class="project-card">
+          <h3>Incident Response Automation</h3>
+          <p>Developed scripts for automated incident triage using ServiceNow and OpsGenie, improving incident resolution speed by 30%.</p>
+          <a href="#">Demo / Details</a>
+        </div>
+      </div>
+    </section>
+    <section class="grid">
+      <div id="contact">
+        <h2>Contact</h2>
+        <ul>
+          <li>Email: <a href="mailto:jagan1626@gmail.com">jagan1626@gmail.com</a></li>
+          <li>Phone: +91 87541 96618</li>
+          <li>Location: Chennai, India</li>
+          <li><a href="https://linkedin.com/in/jagan-nath-520571152" target="_blank">LinkedIn Profile</a></li>
+        </ul>
+      </div>
+      <div id="education">
+        <h2>Education</h2>
+        <ul>
+          <li>MCA – Alagappa University (2025)</li>
+          <li>BCA – Alagappa University (2019)</li>
+          <li>Diploma – Sriram Engineering College</li>
+        </ul>
+      </div>
+    </section>
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Windows Server, AD, GPO, DHCP, DNS</li>
+        <li>Azure, Azure AD, Intune, Citrix, VDI</li>
+        <li>SCCM, ServiceNow, Jira, BMC Remedy</li>
+        <li>CyberArk, RSA, OKTA, MFA, SSO</li>
+        <li>Splunk, Grafana, OpsGenie</li>
+      </ul>
+    </section>
+    <section id="certifications">
+      <h2>Certifications</h2>
+      <ul>
+        <li>Microsoft Certified: 70-410, MCP, Advanced Windows Server</li>
+        <li>AWS Associate, RedHat Associate, CCNA Associate</li>
+      </ul>
+    </section>
+    <section id="achievements">
+      <h2>Key Achievements</h2>
+      <ul>
+        <li>99.9% system uptime through proactive patching & monitoring</li>
+        <li>Resolved 300+ high-priority incidents per quarter</li>
+        <li>5,000+ user onboarding via Azure AD, CyberArk</li>
+        <li>Patch compliance of 98.7% across 800+ endpoints</li>
+        <li>30% faster incident resolution using automation</li>
+      </ul>
+    </section>
+    <section id="hobbies">
+      <h2>Hobbies & Interests</h2>
+      <ul>
+        <li>Chess & Strategic Thinking</li>
+        <li>Exploring Cloud & Cybersecurity</li>
+        <li>Technical Blogging & Community Volunteering</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    &copy; 2025 Jagannath D. Crafted with purpose for a career in IT Infrastructure & Cloud.
+  </footer>
+</body>
+</html>
